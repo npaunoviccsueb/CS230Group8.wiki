@@ -23,6 +23,9 @@ Some of the features include:
 ## **TEAMS PLACEHOLDER**
 
 ## **Strategy**
+* **MILESTONE (Year 1, Q1/Q2):** Launch of the first lock with an aimed initial supply of 5,000 units.
+* (Year 2, Q3,Q4) Listen to initial review, refine the product if needed, expand the production of units.
+* **MILESTONE (Year 2, Q1):**
 
 ## **Slogan**
 Reintroducing the safe in safety.
