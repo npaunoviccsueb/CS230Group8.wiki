@@ -15,10 +15,10 @@ The lock is equipped with a camera, and can be trained to recognize you before y
 ## **External opportunities:**
 We have partnered up with Google to allow Google Assistant support on all of our locks.This partnership will allow users to add and manage all of our locks through the Google Home app as well as through the Google Assistant.
 Some of the features include:
-Home / Away Routine - Uses the devices of household members to determine whether someone is home.
-Remote Locking / Unlocking
-Block Access - Prevent anyone from being able to unlock the door under any circumstance until the lock is no longer blocked.
-Remote camera and microphone access
+* Home / Away Routine - Uses the devices of household members to determine whether someone is home.
+* Remote Locking / Unlocking
+* Block Access - Prevent anyone from being able to unlock the door under any circumstance until the lock is no longer blocked.
+* Remote camera and microphone access
 
 ## **TEAMS PLACEHOLDER**
 
