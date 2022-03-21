@@ -1,0 +1,28 @@
+# **SaFE KEi**
+
+## **1. What are the goals?**
+At SaFE KEi, our team wants to allow people to live a simpler and more secure life. Our product allows its users to forget about locking their doors and instead use advanced Artificial Intelligence to control the safety of their house. Our main goal is to create a product that will allow people to rest assured that their property is safe at all times, whether they are home or not.
+## **2. Where did the idea come from?**
+In a world where break-ins and theft are common news, our team has gathered in an attempt to make stories like these less common. 
+## **3. What is the purpose, values, and mission?**
+### How do we ensure security?
+The main problem of regular locks is that they can be picked. But what would happen if there was no lock to pick? By using advanced AI, we can ensure that only you and people you authorize can get through your security system.
+### What about other people who might need access?
+The user is able to add as many authorized members as they want. Temporary access can also be set up for any guests users might have and the guest enrollment process is fast and easy.
+### How do we ensure it is truly you at the door?
+The lock is equipped with a camera, and can be trained to recognize you before you even reach the door. The built-in microphone allows you to set a pass-phrase for additional security. And if biometric authentication ever fails, unlocking your door is as simple as approving an automatically sent out attempted unlock request on your phone. If unexpected guests appear at the door, they may use the built-in assistant to call or send an audio or video message to any of the authorized users of the lock.
+
+## **External opportunities:**
+We have partnered up with Google to allow Google Assistant support on all of our locks.This partnership will allow users to add and manage all of our locks through the Google Home app as well as through the Google Assistant.
+Some of the features include:
+Home / Away Routine - Uses the devices of household members to determine whether someone is home.
+Remote Locking / Unlocking
+Block Access - Prevent anyone from being able to unlock the door under any circumstance until the lock is no longer blocked.
+Remote camera and microphone access
+
+## **TEAMS PLACEHOLDER**
+
+## **Strategy**
+
+## **Slogan**
+Reintroducing the safe in safety.
