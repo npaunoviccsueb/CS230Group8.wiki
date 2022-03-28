@@ -20,12 +20,19 @@ Some of the features include:
 * Block Access - Prevent anyone from being able to unlock the door under any circumstance until the lock is no longer blocked.
 * Remote camera and microphone access
 
+Through our partnership with the [UPS](https://www.ups.com/us/en/Home.page), your packages can safely be delivered to your hallway. On the [UPS Account Portal](https://www.ups.com/us/en/Home.page), simply select hallway delivery, and your packages will be safely delivered through temporary access to your lock. All deliveries will be automatically recorded for additional security.
+
 ## **TEAMS PLACEHOLDER**
 
 ## **Strategy**
 * **MILESTONE (Year 1, Q1/Q2):** Launch of the first lock with an aimed initial supply of 5,000 units.
-* (Year 2, Q3,Q4) Listen to initial review, refine the product if needed, expand the production of units.
-* **MILESTONE (Year 2, Q1):**
+* (Year 1, Q3,Q4): Listen to initial review, refine the product if needed, expand the production of units.
+* **MILESTONE (Year 2, Q1):** Introduce Google Assistant integration with 100% coverage.
+* (Year 2, Q2/Q3/Q4): Prepare for further third party integration and cloud access for partners
+* **MILESTONE (Year 3, Q1):** Start rollout and reach at least 25% coverage for UPS partnership.
+* (Year 3, Q2): Expand UPS partnership to 50% coverage.
+* (Year 3, Q3): Expand UPS partnership to 75% coverage.
+* (Year 3, Q4): Expand UPS partnership to 100% coverage.
 
 ## **Slogan**
 Reintroducing the safe in safety.
