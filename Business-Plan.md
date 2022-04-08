@@ -22,7 +22,23 @@ Some of the features include:
 
 Through our partnership with the [UPS](https://www.ups.com/us/en/Home.page), your packages can safely be delivered to your hallway. On the [UPS Account Portal](https://www.ups.com/us/en/Home.page), simply select hallway delivery, and your packages will be safely delivered through temporary access to your lock. All deliveries will be automatically recorded for additional security.
 
-## **TEAMS PLACEHOLDER**
+## **Teams**
+
+### Anthony Heck
+
+placeholder
+
+### Nikola Paunovic
+
+placeholder
+
+### Jorge Chavez
+
+placeholder
+
+### Andres Chavez Vazquez
+
+placeholder
 
 ## **Strategy**
 * **MILESTONE (Year 1, Q1/Q2):** Launch of the first lock with an aimed initial supply of 5,000 units.
