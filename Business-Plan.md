@@ -56,7 +56,7 @@ Reintroducing the safe in safety.
 # **Our Cultural Policy**
 
 ## **Core Values**
-The safety of our customers is our number one priority. In an advancing technological world, we strive to protect with a matching level of technology.
+The safety of our customers is our number one priority. In an advancing technological world, we strive to protect with a matching level of technology. We want nothing more than security and peace of mind not only for our customers, but for our employees as well. Inclusion from all aspects and communities help to diversify our ideas and cultural customs. By promoting diversity in our company, we wish to help and protect as many people as we can.
 ## **Motivation**
 
 ## **Cultural Summary**
