@@ -61,6 +61,6 @@ The safety of our customers is our number one priority. In an advancing technolo
 
 ## **Cultural Summary**
 <ol>
-<li>placeholder <li>placeholder <li>placeholder <li>placeholder <li>placeholder
+<li>Innovation <li>Inclusion <li>Integrity <li>Vulnerability <li>Transparency
 <ol>
 
