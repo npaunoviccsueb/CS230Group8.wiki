@@ -64,5 +64,3 @@ At SaFE KEi, we are open about the information we gather and the security of you
 <ol>
 <li>Innovation <li>Inclusion <li>Integrity <li>Vulnerability <li>Transparency
 <ol>
-
-
