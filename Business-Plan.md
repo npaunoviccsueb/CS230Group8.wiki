@@ -63,6 +63,7 @@ At SaFE KEi, we are open about the information we gather and the security of you
 # **SaFE KEi Ethics Policy**
 <ol>
 <li>Innovation <li>Inclusion <li>Integrity <li>Vulnerability <li>Transparency
-<li> Board Members
 <ol>
+
+## **Board Members**
 
