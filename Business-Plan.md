@@ -68,7 +68,7 @@ At SaFE KEi, we are open about the information we gather and the security of you
 5. Transparency
 
 ## Board Members
-* Elon Musk
+* Elon Musk - 
 * Kai-Fu Lee
 * Steve Jobs
 
