@@ -32,7 +32,7 @@ Anthony is the CEO of SaFE KEi. He received a Bachelor's Degree in Computer Scie
 ### Nikola Paunovic
 <img src="https://github.com/npaunoviccsueb/CS230Group8/blob/main/Nikola.jpg" alt="Nikola Paunovic" width="200"/>
 
-Nikola is the lead software developer at SaFE KEi. He received his Bachelor's Degree in Computer Science from California State University - East Bay. His goal at the company is to create software that will manage the connections between people's devices, the internet, and SaFE KEi's products. Nikola is focused on developing easily accessible privacy and safety tools that others can use in their own day-to-day lives.
+Nikola is a computer science student at California State University - East Bay. He has learned about the field of software development through coursework, as well as individual projects. Nikola has won second place in the Branham High School Hackathon 2020, and has published two Visual Studio Code extensions to the Microsoft Marketplace, one of which has reached more than 60,000 installations worldwide. His goal is to create easy-to-use applications that people can utilize to make their lives more efficient.
 
 ### Jorge Chavez
 <img src="https://github.com/npaunoviccsueb/CS230Group8/blob/main/Jorge.jpg" alt="Jorge Chavez" width="200"/>
