@@ -58,13 +58,12 @@ placeholder
 Reintroducing the safe in safety.
 
 # **Our Cultural Policy**
-<ol> <li>Innovation <li>Diversity and Inclusion <li>Fairness <li>Transparency <li>Teamwork <li>Passion
 ## **Core Values**
 The safety of our customers is our number one priority. In an advancing technological world, we strive to protect with a matching level of technology. We want nothing more than security and peace of mind not only for our customers, but for our employees as well. Inclusion from all aspects and communities help to diversify our ideas and cultural customs. By promoting diversity in our company, we wish to help and protect as many people as we can.
 ## **Motivation**
 At SaFE KEi, we are open about the information we gather and the security of your data. We are not only concerned with your at-home safety, but the safety of your personal information. Your information will not be sold at any point in time and we are adamant about keeping your data secure. 
 ## **Cultural Summary**
-
+<ol> <li>Innovation <li>Diversity and Inclusion <li>Fairness <li>Transparency <li>Teamwork <li>Passion
 # **SaFE KEi Ethics Policy**
 1. Innovation - At SaFE KEi we strive to apply strong safety and security practices to avoid unintended results that create risks of harm. We aim to integrate new technology and high levels of scientific AI development into every product available to our customers.
 2. Inclusion - SaFE KEi's endeavor of inclusivity stands firm in that: 1. We will treat others with respect at all times. 2. Foster teamwork and employee participation, encouraging the representation of different employee perspectives. 3. Confront the decisions or behaviors of others that are based on conscious or unconscious biases. 4. Support flexible work arrangements for co-workers with different needs, abilities, and/or obligations. 5. SaFE KEi will not tolerate discrimination, harassment, or any behavior or language that is abusive, offensive, or unwelcome.
