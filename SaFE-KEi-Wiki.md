@@ -45,14 +45,16 @@ Jorge is the lead hardware engineer at SaFE KEi. He received his Bachelor's Degr
 Andres is the CPO at SaFE KEi. He received his Bachelor's and Master's degree in Business Administration from California State University - East Bay. His goal at the company is to keep a clear product direction, including product vision, development and management. Andres is dedicated to keeping integrity at SaFE KEi and making sure all processes are running smoothly and at a consistent rate.
 
 ## **Strategy**
-* **MILESTONE (Year 1, Q1/Q2):** Launch of the first lock with an aimed initial supply of 5,000 units.
-* (Year 1, Q3,Q4): Listen to initial review, refine the product if needed, expand the production of units.
-* **MILESTONE (Year 2, Q1):** Introduce Google Assistant integration with 100% coverage.
-* (Year 2, Q2/Q3/Q4): Prepare for further third party integration and cloud access for partners
-* **MILESTONE (Year 3, Q1):** Start rollout and reach at least 25% coverage for UPS partnership.
-* (Year 3, Q2): Expand UPS partnership to 50% coverage.
-* (Year 3, Q3): Expand UPS partnership to 75% coverage.
-* (Year 3, Q4): Expand UPS partnership to 100% coverage.
+We would like to partner up with other companies for a better IOT integration. One of the ways to achieve this is to partner up with other smart home companies for the ability to create routines and events that would create a streamlined synchronization between all smart home devices. Another way is to partner up with other companies that would, for example, allow temporary access to the locks for services such as package delivery.
+
+Future plans (chronologically):
+* Interview people for employment and create a team of at least 10 employees for the first prototype.
+* Create first prototype of lock (at first without smart features) to test the security and overall design.
+* Start implementing smart features and finalize integration with Google Home.
+* Focus on people's questions and suggestions.
+* Conduct a survey and attempt to reach as close to 100% customer satisfaction as possible.
+* If necessary, make adjustments to model for future product releases.
+* Integrate products with top 10 companies in the field in the first 3 years.
 
 ## **Slogan**
 Reintroducing the safe in safety.
