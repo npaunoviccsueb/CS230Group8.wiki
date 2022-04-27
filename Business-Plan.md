@@ -67,7 +67,7 @@ At SaFE KEi, we are open about the information we gather and the security of you
 4. Transparency - We will design AI systems and products that entail appropriate opportunities for feedback, appeal, relevant, and open explanations. Our goal is for our technologies to be guided and directed by appropriate human control.
 
 ## Board Members
-* Elon Musk - Elon Reeve Musk FRS is an entrepreneur, investor, and business magnate. He is the founder, CEO, and Chief Engineer at SpaceX; early-stage investor, CEO, and Product Architect of Tesla, Inc.; founder of The Boring Company; and co-founder of Neuralink and OpenAI. | We have chosen Elong Musk as a board member as we believe that a man who has taken the step forward with Tesla and revolutionized autonomous driving alongside leading the human leap into further deep space exploration with SpaceX, Elon Musk holds evident values with technologies in reshaping the everyday use of AI in our lives.
+* Elon Musk - Elon Reeve Musk FRS is an entrepreneur, investor, and business magnate. He is the founder, CEO, and Chief Engineer at SpaceX; early-stage investor, CEO, and Product Architect of Tesla, Inc.; founder of The Boring Company; and co-founder of Neuralink and OpenAI. | We have chosen Elon Musk as a board member as we believe that a man who has taken the step forward with Tesla and revolutionized autonomous driving alongside leading the human leap into further deep space exploration with SpaceX, Elon Musk holds evident values with technologies in reshaping the everyday use of AI in our lives.
 * Kai-Fu Lee
 * Mark Zuckerberg
 
