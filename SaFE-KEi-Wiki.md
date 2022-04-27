@@ -25,18 +25,22 @@ Through our partnership with the [UPS](https://www.ups.com/us/en/Home.page), you
 ## **Teams**
 
 ### Anthony Heck
+<img src="https://github.com/npaunoviccsueb/CS230Group8/blob/main/Anthony.jpg" alt="Anthony Heck" width="200"/>
 
 placeholder
 
 ### Nikola Paunovic
+<img src="https://github.com/npaunoviccsueb/CS230Group8/blob/main/Nikola.jpg" alt="Nikola Paunovic" width="200"/>
 
 placeholder
 
 ### Jorge Chavez
+<img src="https://github.com/npaunoviccsueb/CS230Group8/blob/main/Jorge.jpg" alt="Jorge Chavez" width="200"/>
 
 placeholder
 
 ### Andres Chavez Vazquez
+<img src="https://github.com/npaunoviccsueb/CS230Group8/blob/main/Andres.jpg" alt="Andres Chavez Vazquez" width="200"/>
 
 placeholder
 
