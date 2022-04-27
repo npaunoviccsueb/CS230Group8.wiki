@@ -27,22 +27,22 @@ Through our partnership with the [UPS](https://www.ups.com/us/en/Home.page), you
 ### Anthony Heck
 <img src="https://github.com/npaunoviccsueb/CS230Group8/blob/main/Anthony.jpg" alt="Anthony Heck" width="200"/>
 
-placeholder
+Anthony is the CEO of SaFE KEi. He received a Bachelor's Degree in Computer Science from California State University - East Bay, and his Master's Degree in Business Administration from San Jose State University. He manages SaFE KEi's overall operations, forms strategies, and maintains structure of the company. Anthony is dedicated to keeping a safe, inclusive, and open environment at work.
 
 ### Nikola Paunovic
 <img src="https://github.com/npaunoviccsueb/CS230Group8/blob/main/Nikola.jpg" alt="Nikola Paunovic" width="200"/>
 
-placeholder
+Nikola is the lead software developer at SaFE KEi. He received his Bachelor's Degree in Computer Science from California State University - East Bay. His goal at the company is to create software that will manage the connections between people's devices, the internet, and SaFE KEi's products. Nikola is focused on developing easily accessible privacy and safety tools that others can use in their own day-to-day lives.
 
 ### Jorge Chavez
 <img src="https://github.com/npaunoviccsueb/CS230Group8/blob/main/Jorge.jpg" alt="Jorge Chavez" width="200"/>
 
-placeholder
+Jorge is the lead hardware engineer at SaFE KEi. He received his Bachelor's Degree in Computer Engineering from California State University - East Bay. His goal at the company is to design the structure and enable the functionality of SaFE KEi's products. Jorge strives to create the most secure products possible while keeping the outer design of the product simple and elegant.
 
 ### Andres Chavez Vazquez
 <img src="https://github.com/npaunoviccsueb/CS230Group8/blob/main/Andres.jpg" alt="Andres Chavez Vazquez" width="200"/>
 
-placeholder
+Andres is the CPO at SaFE KEi. He received his Bachelor's and Master's degree in Business Administration from California State University - East Bay. His goal at the company is to keep a clear product direction, including product vision, development and management. Andres is dedicated to keeping integrity at SaFE KEi and making sure all processes are running smoothly and at a consistent rate.
 
 ## **Strategy**
 * **MILESTONE (Year 1, Q1/Q2):** Launch of the first lock with an aimed initial supply of 5,000 units.
