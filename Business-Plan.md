@@ -63,7 +63,7 @@ At SaFE KEi, we are open about the information we gather and the security of you
 # **SaFE KEi Ethics Policy**
 1. Innovation - At SaFE KEi we strive to apply strong safety and security practices to avoid unintended results that create risks of harm. We aim to integrate new technology and high levels of scientific AI development into every product available to our customers.
 2. Inclusion - SaFE KEi's endeavor of inclusivity stands firm in that: 1. We will treat others with respect at all times. 2. Foster teamwork and employee participation, encouraging the representation of different employee perspectives. 3. Confront the decisions or behaviors of others that are based on conscious or unconscious biases. 4. Support flexible work arrangements for co-workers with different needs, abilities, and/or obligations. 5. SaFE KEi will not tolerate discrimination, harassment, or any behavior or language that is abusive, offensive, or unwelcome.
-3. Integrity 
+3. Integrity - At SaFE KEi we hold ourselves responsible to 
 4. Vulnerability 
 5. Transparency
 
