@@ -61,7 +61,7 @@ The safety of our customers is our number one priority. In an advancing technolo
 At SaFE KEi, we are open about the information we gather and the security of your data. We are not only concerned with your at-home safety, but the safety of your personal information. Your information will not be sold at any point in time and we are adamant about keeping your data secure. 
 ## **Cultural Summary**
 # **SaFE KEi Ethics Policy**
-1. Innovation 
+1. Innovation - At SaFE KEi we strive to 
 2. Inclusion 
 3. Integrity 
 4. Vulnerability 
