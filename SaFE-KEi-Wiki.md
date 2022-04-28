@@ -27,7 +27,7 @@ Through our potential partnership with [UPS](https://www.ups.com/us/en/Home.page
 ### Anthony Heck
 <img src="https://github.com/npaunoviccsueb/CS230Group8/blob/main/Anthony.jpg" alt="Anthony Heck" width="200"/>
 
-Anthony is the CEO of SaFE KEi. He received a Bachelor's Degree in Computer Science from California State University - East Bay, and his Master's Degree in Business Administration from San Jose State University. He manages SaFE KEi's overall operations, forms strategies, and maintains structure of the company. Anthony is dedicated to keeping a safe, inclusive, and open environment at work.
+Anthony is a student at California State University - East Bay. He is pursuing a Bachelor's Degree in Computer Science and enjoys collaborating in teams. Anthony's interests are creating amazing user experiences through use of computer programming and graphic design. He is passionate about working with others to diversify ideas.
 
 ### Nikola Paunovic
 <img src="https://github.com/npaunoviccsueb/CS230Group8/blob/main/Nikola.jpg" alt="Nikola Paunovic" width="200"/>
