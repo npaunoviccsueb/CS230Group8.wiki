@@ -78,5 +78,7 @@ At SaFE KEi, we are open about the information we gather and the security of you
 * Kai-Fu Lee - Kai-Fu Lee is a Taiwanese computer scientist, businessman, and writer. He is currently based in Beijing, China. Lee developed a speaker-independent, continuous speech recognition system as his Ph.D. thesis at Carnegie Mellon University. He later worked as an executive, first at Apple, then at SGI, Microsoft, and Google. | Kai-Fu Lee's involvement and leadership roles at companies such as Google China, Microsoft Asia, and Apple, all hold true that Dr. Lee's AI projects have proven that it is well within his grasp to take on another venture with SaFE KEi and our goals as an AI Safety Startup.
 * Mark Zuckerberg - Mark Elliot Zuckerberg is an American media magnate, internet entrepreneur, and philanthropist. He is known for co-founding the social media website Facebook and its parent company Meta Platforms, of which he is the chairman, chief executive officer, and controlling shareholder. Zuckerberg also had the distinction of being the world's youngest billionaire, which he achieved in 2008 at the age of 24. | Zuckerberg's new quest into the Metaverse makes a link between Meta Platforms and SaFE KEi's dependency and admiration for new technologies. With this new deed into the virtual world where the rules of technology are the only limit, Mark Zuckerberg falls into the very shortlist of SaFE KEi's board members. 
 
-# **Experimentation**
+# **Experimentation & Priorities**
+## **A. Experimentation**
+
 
