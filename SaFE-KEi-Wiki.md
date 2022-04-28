@@ -88,4 +88,5 @@ By researching and studying other home security services, we can be efficient wi
 <li>Start posting advertisements on social media platforms and other websites where consumers would want home security like Home Depot, Lowes, and Ace Hardware.
 
 ### **Stage 3: Implement**
--
+<ul><li>Use customer surveys, responses, and complaints to further improve the functionality of SaFE KEi.
+<li>Work with package delivery services such as FedEx, UPS, USPS, and Amazon to create safer package delivery.
