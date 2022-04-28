@@ -96,3 +96,6 @@ Test our products in different weathers to make sure it can be used worldwide.
 * Begin testing our product in different environments to make sure it can withstand different types of weather.
 to make a durable and reliable product.
 * Compare our security home device to other similar products to find ways we can improve our products in this market. 
+*Follow up with all reviews and survey submitted by customers and retail sellers to further improve our products.
+*Build relationships and partnership with different companies to expand our compatibility and usage of our products.
+Compatibility is important, so our products can be used by anyone and we can expand our product usage.
