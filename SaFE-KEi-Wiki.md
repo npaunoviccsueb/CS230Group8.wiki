@@ -43,7 +43,7 @@ C++, Java, and python. so far he enjoys C++. He received his associates degree a
 ### Andres Chavez Vazquez
 <img src="https://github.com/npaunoviccsueb/CS230Group8/blob/main/Andres.jpg" alt="Andres Chavez Vazquez" width="200"/>
 
-Andres is the CPO at SaFE KEi. He received his Bachelor's and Master's degree in Business Administration from California State University - East Bay. His goal at the company is to keep a clear product direction, including product vision, development and management. Andres is dedicated to keeping integrity at SaFE KEi and making sure all processes are running smoothly and at a consistent rate.
+Andres graduated from Eastside College Preparatory School with an interest in computer science after exposure to beginner-level python. Thus, his interest carried onto California State Uuniveristy East Bay where he now pursues a bachelor's degree in computer science and is focusing on app development.
 
 ## **Strategy**
 We would like to partner up with other companies for a better IOT integration. One of the ways to achieve this is to partner up with other smart home companies for the ability to create routines and events that would create a streamlined synchronization between all smart home devices. Another way is to partner up with other companies that would, for example, allow temporary access to the locks for services such as package delivery.
