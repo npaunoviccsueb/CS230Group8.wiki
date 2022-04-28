@@ -38,7 +38,8 @@ Nikola is a computer science student at California State University - East Bay. 
 <img src="https://github.com/npaunoviccsueb/CS230Group8/blob/main/Jorge.jpg" alt="Jorge Chavez" width="200"/>
 
 Jorge is a computer science student at California State University - East Bay. He has taken different coding classes.
-C++, Java, and python. so far he enjoys C++. 
+C++, Java, and python. so far he enjoys C++. He received his associates degree at De Anza for Math Science and Engineering.
+
 ### Andres Chavez Vazquez
 <img src="https://github.com/npaunoviccsueb/CS230Group8/blob/main/Andres.jpg" alt="Andres Chavez Vazquez" width="200"/>
 
