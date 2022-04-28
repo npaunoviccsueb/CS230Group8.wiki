@@ -82,6 +82,7 @@ At SaFE KEi, we are open about the information we gather and the security of you
 ## **A. Experimentation**
 ### **Stage 1: Research**
 <ul><li>By researching and studying other home security services, we can be efficient with what business models work for this type of market.
+Test our products in different weathers to make sure it can be used worldwide. 
 
 ### **Stage 2: Outreach**
 <ul><li>Begin reaching out to other companies for partnerships. Ie: Nest, Google Home, Wyze, Amazon, Home Depot.
@@ -92,3 +93,6 @@ At SaFE KEi, we are open about the information we gather and the security of you
 <li>Work with package delivery services such as FedEx, UPS, USPS, and Amazon to create safer package delivery.
 
 # **Priorities**
+* Begin testing our product in different environments to make sure it can withstand different types of weather.
+to make a durable and reliable product.
+* Compare our security home device to other similar products to find ways we can improve our products in this market. 
