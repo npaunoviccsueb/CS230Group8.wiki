@@ -20,7 +20,7 @@ Some of the features include:
 * Block Access - Prevent anyone from being able to unlock the door under any circumstance until the lock is no longer blocked.
 * Remote camera and microphone access
 
-Through our partnership with the [UPS](https://www.ups.com/us/en/Home.page), your packages can safely be delivered to your hallway. On the [UPS Account Portal](https://www.ups.com/us/en/Home.page), simply select hallway delivery, and your packages will be safely delivered through temporary access to your lock. All deliveries will be automatically recorded for additional security.
+Through our potential partnership with [UPS](https://www.ups.com/us/en/Home.page), your packages can safely be delivered to your hallway. Users will have an option to choose for their packages to be delivered inside the house since the lock will be able to grant temporary access to any registered delivery person.
 
 ## **Teams**
 
