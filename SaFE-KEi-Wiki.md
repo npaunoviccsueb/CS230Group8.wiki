@@ -13,7 +13,7 @@ The user is able to add as many authorized members as they want. Temporary acces
 The lock is equipped with a camera, and can be trained to recognize you before you even reach the door. The built-in microphone allows you to set a pass-phrase for additional security. And if biometric authentication ever fails, unlocking your door is as simple as approving an automatically sent out attempted unlock request on your phone. If unexpected guests appear at the door, they may use the built-in assistant to call or send an audio or video message to any of the authorized users of the lock.
 
 ## **External opportunities:**
-We have partnered up with Google to allow [Google Assistant](https://assistant.google.com/) support on all of our locks. This partnership will allow users to add and manage all of our locks through the Google Home app as well as through the Google Assistant.
+We plan on partnering up with Google to allow [Google Assistant](https://assistant.google.com/) support on all of our locks. This partnership will allow users to add and manage all of our locks through the Google Home app as well as through the Google Assistant.
 Some of the features include:
 * Home / Away Routine - Uses the devices of household members to determine whether someone is home.
 * Remote Locking / Unlocking
