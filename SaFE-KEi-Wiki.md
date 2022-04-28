@@ -84,8 +84,8 @@ At SaFE KEi, we are open about the information we gather and the security of you
 By researching and studying other home security services, we can be efficient with what business models work for this type of market.
 
 ### **Stage 2: Outreach**
--Begin reaching out to other companies for partnerships. Ie: Nest, Google Home, Wyze, Amazon, Home Depot.
--Start posting advertisements on social media platforms and other websites where consumers would want home security like Home Depot, Lowes, and Ace Hardware.
+<ul><li>Begin reaching out to other companies for partnerships. Ie: Nest, Google Home, Wyze, Amazon, Home Depot.
+<li>Start posting advertisements on social media platforms and other websites where consumers would want home security like Home Depot, Lowes, and Ace Hardware.
 
 ### **Stage 3: Implement**
 -
