@@ -43,7 +43,7 @@ C++, Java, and python. so far he enjoys C++. He received his associates degree a
 ### Andres Chavez Vazquez
 <img src="https://github.com/npaunoviccsueb/CS230Group8/blob/main/Andres.jpg" alt="Andres Chavez Vazquez" width="200"/>
 
-Andres graduated from Eastside College Preparatory School with an interest in computer science after exposure to beginner-level python. Thus, his interest carried onto California State Univeristy East Bay where he now pursues a bachelor's degree in computer science and is focusing on app development.
+Andres graduated from Eastside College Preparatory School with an interest in computer science after exposure to beginner-level python. Thus, his interest carried onto California State Univeristy East Bay where he now pursues a bachelor's degree in computer science and is focusing on mobile app development.
 
 ## **Strategy**
 We would like to partner up with other companies for a better IOT integration. One of the ways to achieve this is to partner up with other smart home companies for the ability to create routines and events that would create a streamlined synchronization between all smart home devices. Another way is to partner up with other companies that would, for example, allow temporary access to the locks for services such as package delivery.
