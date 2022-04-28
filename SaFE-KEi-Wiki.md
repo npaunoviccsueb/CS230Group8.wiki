@@ -100,3 +100,5 @@ to make a durable and reliable product.
 * Follow up with all reviews and survey submitted by customers and retail sellers to further improve our products.
 * Build relationships and partnership with different companies to expand our compatibility and usage of our products.
 Compatibility is important, so our products can be used by anyone and we can expand our product usage.
+
+[YouTube Presentation](https://youtu.be/ab8UzAABZZk)
