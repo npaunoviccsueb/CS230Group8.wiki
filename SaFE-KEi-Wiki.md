@@ -37,8 +37,8 @@ Nikola is a computer science student at California State University - East Bay. 
 ### Jorge Chavez
 <img src="https://github.com/npaunoviccsueb/CS230Group8/blob/main/Jorge.jpg" alt="Jorge Chavez" width="200"/>
 
-Jorge is the lead hardware engineer at SaFE KEi. He received his Bachelor's Degree in Computer Engineering from California State University - East Bay. His goal at the company is to design the structure and enable the functionality of SaFE KEi's products. Jorge strives to create the most secure products possible while keeping the outer design of the product simple and elegant.
-
+Jorge is a computer science student at California State University - East Bay. He has taken different coding classes.
+C++, Java, and python. so far he enjoys C++. 
 ### Andres Chavez Vazquez
 <img src="https://github.com/npaunoviccsueb/CS230Group8/blob/main/Andres.jpg" alt="Andres Chavez Vazquez" width="200"/>
 
