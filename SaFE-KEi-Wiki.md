@@ -1,3 +1,5 @@
+<img src="https://github.com/npaunoviccsueb/CS230Group8/blob/main/SaFE_KEi_logo_1.png" alt="Anthony Heck" width="300"/>
+
 # **SaFE KEi**
 
 ## **1. What are the goals?**
