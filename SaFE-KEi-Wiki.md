@@ -29,7 +29,7 @@ Through our potential partnership with [UPS](https://www.ups.com/us/en/Home.page
 ### Anthony Heck
 <img src="https://github.com/npaunoviccsueb/CS230Group8/blob/main/Anthony.jpg" alt="Anthony Heck" width="200"/>
 
-Anthony is a student at California State University - East Bay. He is pursuing a Bachelor's Degree in Computer Science and enjoys collaborating in teams. Anthony's interests are creating amazing user experiences through use of computer programming and graphic design. He is passionate about working with others to diversify ideas.
+Anthony is a student at California State University - East Bay. He is pursuing a Bachelor's Degree in Computer Science and enjoys collaborating in teams. Anthony's interests are creating amazing user experiences through use of computer programming and graphic design. He proficient in Adobe Photoshop, Illustrator, Premiere Pro, After Effects, and Blender and is passionate about working with others to diversify ideas.
 
 ### Nikola Paunovic
 <img src="https://github.com/npaunoviccsueb/CS230Group8/blob/main/Nikola.jpg" alt="Nikola Paunovic" width="200"/>
